@@ -1,0 +1,12 @@
+{
+  "id": "./",
+  "name": "Smart Shop Management Pro",
+  "short_name": "SmartShop",
+  "description": "Complete Shop ERP, POS, Inventory, Daily Cashbox, Due Management & Accounting (Google Sheets Backend).",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#047857",
+  "background_color": "#f8fafc",
+  "lang": "bn"
+}
