@@ -1,4 +1,4 @@
-# Smart Shop Management Pro — Minimal 5-File Edition (Google Sheets + GitHub Pages)
+https://abdullahprodeveloper.github.io/G-j-hihabkhata/
 
 এই প্রজেক্টটি সবচেয়ে কম ফাইলে (`Code.gs` + `index.html` + `manifest.json` + `sw.js` + `README.md`) তৈরি করা হয়েছে যাতে:
 - **সব হিসাব ও ডাটাবেস** আপনার ব্যক্তিগত **Google Sheets**-এ থাকে (`Code.gs` দ্বারা পরিচালিত)।
