@@ -1,5 +1,11 @@
 https://abdullahprodeveloper.github.io/G-j-hihabkhata/
 
+
+api:.   
+
+https://script.google.com/macros/s/AKfycbw688q_PjFXThSvyDT0l07gNMIHGiMo2qhI9zKBKZOEA0JRuJ0XptTPXeSwLwaIwZV1/exec
+
+
 এই প্রজেক্টটি সবচেয়ে কম ফাইলে (`Code.gs` + `index.html` + `manifest.json` + `sw.js` + `README.md`) তৈরি করা হয়েছে যাতে:
 - **সব হিসাব ও ডাটাবেস** আপনার ব্যক্তিগত **Google Sheets**-এ থাকে (`Code.gs` দ্বারা পরিচালিত)।
 - **সম্পূর্ণ ওয়েব অ্যাপ (Frontend)** ফ্রি **GitHub Pages**-এ হোস্ট করা যায় (`index.html`, `manifest.json`, `sw.js`)।
