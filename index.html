@@ -131,7 +131,7 @@
   const STORE_LANG_KEY = "smartshop_lang";
 
   const state = {
-    apiUrl: DEFAULT_API_URL || localStorage.getItem(STORE_API_KEY) || "",
+    apiUrl: DEFAULT_API_URL || localStorage.getItem(STORE_API_KEY) || "https://script.google.com/macros/s/AKfycbw688q_PjFXThSvyDT0l07gNMIHGiMo2qhI9zKBKZOEA0JRuJ0XptTPXeSwLwaIwZV1/exec",
     token: "", // Security: kept in JS memory only
     user: null,
     lang: localStorage.getItem(STORE_LANG_KEY) || "bn",
